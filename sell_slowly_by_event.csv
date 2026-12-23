@@ -1,0 +1,137 @@
+group,event,volume,moments,at_once_1000,slow_no_refill_1000,slow_refill_1000,at_once_5000,slow_no_refill_5000,slow_refill_5000,at_once_10000,slow_no_refill_10000,slow_refill_10000,price_move_cents
+"Baseball, run spread",Baltimore Orioles vs. Cincinnati Reds,7143.85,58,83.76,81.61,82.19,68.63,72.94,73.97,54.38,66.2,68.6,17.83
+"Baseball, run spread",Boston Red Sox vs. Los Angeles Angels,13875.65,32,92.91,85.67,86.8,74.41,79.88,81.78,62.43,76.13,79.91,15.31
+"Baseball, run spread",Chicago White Sox vs. Cleveland Guardians,10807.02,76,87.86,91.53,92.07,74.66,83.48,87.23,63.5,77.37,84.06,8.63
+"Baseball, run spread",Detroit Tigers vs. Texas Rangers,12900.44,54,91.92,93.11,93.76,79.37,86.98,90.38,68.22,82.83,86.76,13.28
+"Baseball, run spread",Miami Marlins vs. Athletics,20321.65,46,87.68,88.14,89.19,73.85,82.46,85.05,64.3,76.0,81.25,12.3
+"Baseball, run spread",Milwaukee Brewers vs. Arizona Diamondbacks,9523.63,56,95.19,88.55,88.78,80.65,84.43,85.65,66.56,80.63,83.31,14.77
+"Baseball, run spread",Minnesota Twins vs. New York Yankees,144.25,36,76.81,84.7,86.36,62.88,76.45,77.79,51.54,72.94,74.88,7.33
+"Baseball, run spread",New York Mets vs. Atlanta Braves,30477.1,100,89.14,88.92,89.26,85.61,84.33,84.6,80.1,83.17,83.6,8.46
+"Baseball, run spread",Philadelphia Phillies vs. Kansas City Royals,21472.01,46,85.13,84.83,86.08,74.0,73.76,76.6,63.67,71.32,74.11,13.7
+"Baseball, run spread",Pittsburgh Pirates vs. Washington Nationals,3761.71,72,86.93,89.01,89.64,77.5,83.37,83.74,68.13,80.76,81.38,22.17
+"Baseball, run spread",San Diego Padres vs. Los Angeles Dodgers,122848.6,46,94.44,93.35,93.44,90.73,89.68,89.75,83.32,89.4,89.59,11.11
+"Baseball, run spread",San Francisco Giants vs. Colorado Rockies,17850.94,52,91.27,87.8,88.08,84.72,83.62,83.31,78.14,83.53,83.52,17.9
+"Baseball, run spread",St. Louis Cardinals vs. Chicago Cubs,51082.8,56,86.61,86.44,86.93,78.77,80.72,81.04,67.53,76.65,77.28,16.66
+"Baseball, run spread",Tampa Bay Rays vs. Houston Astros,7285.21,56,86.04,87.23,87.32,74.1,79.87,80.36,63.03,75.34,76.64,22.5
+"Baseball, run spread",Toronto Blue Jays vs. Seattle Mariners,2876.43,44,89.41,88.26,89.44,79.97,84.09,85.53,74.87,80.05,81.59,15.02
+"Baseball, total runs",Baltimore Orioles vs. Cincinnati Reds,14415.58,12,94.42,74.84,78.35,78.13,61.46,63.58,66.38,54.32,57.77,23.41
+"Baseball, total runs",Boston Red Sox vs. Los Angeles Angels,5197.25,38,83.18,89.7,90.96,67.41,83.42,84.27,54.22,78.92,81.03,16.47
+"Baseball, total runs",Chicago White Sox vs. Cleveland Guardians,7391.4,48,71.52,83.02,84.03,54.46,69.25,71.54,43.22,61.52,65.49,9.0
+"Baseball, total runs",Detroit Tigers vs. Texas Rangers,7340.9,34,93.79,92.07,92.11,88.85,88.54,88.83,80.25,86.65,87.44,20.74
+"Baseball, total runs",Miami Marlins vs. Athletics,21619.86,50,71.77,77.3,76.95,54.22,65.33,67.17,42.86,61.49,61.14,13.3
+"Baseball, total runs",Milwaukee Brewers vs. Arizona Diamondbacks,20875.24,48,93.37,88.22,88.58,85.1,84.68,84.95,77.5,84.42,85.04,12.19
+"Baseball, total runs",Minnesota Twins vs. New York Yankees,5138.3,58,80.38,81.86,82.68,70.22,77.23,77.64,58.55,75.01,75.82,14.26
+"Baseball, total runs",New York Mets vs. Atlanta Braves,12117.37,80,86.94,88.83,89.94,81.91,84.57,85.09,77.71,81.3,81.79,13.05
+"Baseball, total runs",Philadelphia Phillies vs. Kansas City Royals,1073.01,42,92.27,84.77,85.8,78.91,79.86,80.64,62.34,76.4,78.14,12.69
+"Baseball, total runs",Pittsburgh Pirates vs. Washington Nationals,72282.23,60,88.36,90.86,91.05,81.15,87.01,87.47,71.06,85.3,86.5,11.52
+"Baseball, total runs",San Diego Padres vs. Los Angeles Dodgers,4468.26,40,80.97,88.11,88.95,63.61,80.74,83.0,51.52,75.99,79.5,10.15
+"Baseball, total runs",San Francisco Giants vs. Colorado Rockies,21676.62,62,84.92,89.37,90.02,77.73,83.27,83.35,70.63,81.16,81.92,13.6
+"Baseball, total runs",St. Louis Cardinals vs. Chicago Cubs,12429.12,38,88.15,92.02,92.24,74.71,89.18,89.82,62.09,85.81,87.61,19.84
+"Baseball, total runs",Tampa Bay Rays vs. Houston Astros,5496.11,12,73.73,93.69,93.7,60.62,83.76,84.15,47.01,79.57,80.48,25.58
+"Baseball, total runs",Toronto Blue Jays vs. Seattle Mariners,28975.11,42,79.72,85.07,86.69,64.87,76.0,77.88,55.96,70.53,73.27,10.36
+"Baseball, who wins",Baltimore Orioles vs. Cincinnati Reds,215280.56,46,94.93,96.27,96.27,90.26,94.69,94.83,85.83,92.98,93.84,22.3
+"Baseball, who wins",Boston Red Sox vs. Los Angeles Angels,104240.67,34,93.14,96.28,96.55,87.94,90.53,91.47,79.1,86.94,88.73,11.68
+"Baseball, who wins",Chicago White Sox vs. Cleveland Guardians,251704.57,54,93.5,96.8,97.12,86.04,93.31,93.88,81.55,90.36,91.46,16.24
+"Baseball, who wins",Detroit Tigers vs. Texas Rangers,104005.47,36,95.21,96.67,96.82,93.65,93.95,94.16,91.53,92.8,93.02,16.64
+"Baseball, who wins",Miami Marlins vs. Athletics,155883.66,38,94.67,97.49,97.58,91.32,95.55,95.92,87.11,94.68,94.94,11.43
+"Baseball, who wins",Milwaukee Brewers vs. Arizona Diamondbacks,160138.89,52,92.46,96.22,96.57,84.02,92.09,93.0,80.83,89.12,89.76,14.73
+"Baseball, who wins",Minnesota Twins vs. New York Yankees,223400.77,38,97.92,98.5,98.58,95.33,97.92,97.98,92.63,96.8,97.17,11.66
+"Baseball, who wins",New York Mets vs. Atlanta Braves,782763.44,98,95.39,97.61,97.72,93.02,95.77,95.94,91.94,94.65,94.92,6.89
+"Baseball, who wins",Philadelphia Phillies vs. Kansas City Royals,285223.68,40,93.81,96.5,96.81,86.8,94.1,94.87,78.07,91.84,93.09,11.3
+"Baseball, who wins",Pittsburgh Pirates vs. Washington Nationals,269880.52,72,96.63,97.8,97.89,89.46,96.34,96.74,85.47,93.77,94.66,19.77
+"Baseball, who wins",San Diego Padres vs. Los Angeles Dodgers,226398.73,42,92.89,96.87,97.03,88.38,94.3,94.72,85.33,92.33,92.72,7.76
+"Baseball, who wins",San Francisco Giants vs. Colorado Rockies,118622.33,62,90.31,92.5,92.96,82.75,86.44,87.24,79.61,84.12,84.17,17.61
+"Baseball, who wins",St. Louis Cardinals vs. Chicago Cubs,301215.06,88,95.55,97.75,97.85,92.14,96.46,96.6,88.71,95.47,95.74,6.97
+"Baseball, who wins",Tampa Bay Rays vs. Houston Astros,626115.45,54,86.79,92.82,93.09,79.0,89.47,88.53,72.28,88.8,87.09,18.22
+"Baseball, who wins",Toronto Blue Jays vs. Seattle Mariners,72123.72,32,98.1,98.63,98.63,97.42,98.08,98.22,96.05,97.78,97.94,13.37
+"Counter-Strike, who wins",Counter-Strike: 1WIN vs B8 (BO3) - PGL Masters Bucharest: European Qualifier Playoffs,267705.03,20,95.67,97.31,97.38,80.34,94.64,95.51,62.47,86.46,91.77,9.85
+"Counter-Strike, who wins",Counter-Strike: 6666 vs Nice Try (BO1) - Roman Imperium Cup Group B,6332.99,2,31.0,63.11,86.75,17.13,40.83,53.12,8.56,30.15,45.19,9.45
+"Counter-Strike, who wins",Counter-Strike: 9z vs G2 (BO3) - FISSURE PLAYGROUND Group A,205737.23,78,95.86,97.08,97.27,87.58,94.59,95.68,75.24,91.01,94.28,8.96
+"Counter-Strike, who wins",Counter-Strike: Alliance vs TYLOO (BO3) - FISSURE PLAYGROUND Group B,109642.21,48,95.78,97.14,97.35,83.1,95.23,95.93,68.74,90.94,94.67,13.15
+"Counter-Strike, who wins",Counter-Strike: Alliance vs magic (BO3) - FISSURE PLAYGROUND Group B,1340410.26,46,92.8,95.88,96.25,76.83,92.39,93.24,65.46,87.83,89.38,13.66
+"Counter-Strike, who wins",Counter-Strike: Astralis vs 5star (BO3) - FISSURE PLAYGROUND Group A,291550.46,62,93.78,95.93,96.13,79.56,91.38,93.29,67.36,84.61,89.38,9.6
+"Counter-Strike, who wins",Counter-Strike: Back to Back  vs Galorys (BO3) - PGL Masters Bucharest: South American Closed Qualifier Playoffs,32475.81,70,86.93,92.5,93.0,60.86,81.69,86.71,44.21,69.12,79.2,14.99
+"Counter-Strike, who wins",Counter-Strike: Bebop vs WBT Academy (BO3) - NODWIN Clutch Series Play-In Group D,4863.35,76,59.15,75.95,81.1,23.54,45.16,59.98,11.78,25.78,46.5,8.89
+"Counter-Strike, who wins",Counter-Strike: Esport Academy Copenhagen vs ex-Zero Tenacity (BO3) - CCT Europe Series #8 Group Stage,1880.57,34,79.95,91.77,93.75,41.43,69.8,83.25,25.04,50.52,69.4,10.65
+"Counter-Strike, who wins",Counter-Strike: FLXRE vs MADMAN (BO3) - CCT Europe Contenders #9 Playoffs,5646.46,56,44.45,75.02,83.66,9.8,33.1,45.97,4.9,18.0,25.72,15.02
+"Counter-Strike, who wins",Counter-Strike: Falcons Force vs mellren (BO3) - CCT Europe Closed Qualifier: Series #9 Group A,10360.18,26,77.82,93.09,94.01,35.18,63.62,79.1,21.24,41.05,60.77,9.77
+"Counter-Strike, who wins",Counter-Strike: Flame Hard vs Nice Try (BO1) - Roman Imperium Cup Group B,52.6,2,38.13,40.59,46.37,16.59,25.37,38.18,8.3,12.51,37.02,3.0
+"Counter-Strike, who wins",Counter-Strike: G2 vs 5star (BO3) - FISSURE PLAYGROUND Group A,240172.95,54,94.35,95.5,95.97,78.33,89.24,94.06,63.9,76.53,91.75,2.76
+"Counter-Strike, who wins",Counter-Strike: Giant Pandas vs STATE (BO1) - Roman Imperium Cup Group B,2.53,2,30.82,40.33,43.04,22.99,34.74,36.08,11.7,29.33,33.35,0.5
+"Counter-Strike, who wins",Counter-Strike: INOX Division vs Black Phoenix (BO3) - CCT Europe Series #8 Group Stage,42390.73,50,70.4,85.03,88.54,39.36,63.04,69.37,24.77,47.6,58.75,18.12
+"Counter-Strike, who wins",Counter-Strike: Inner Circle Academy vs Fire Flux Esports (BO3) - CCT Europe Challengers Series Playoffs,24265.9,58,81.41,91.9,93.79,43.08,68.07,81.33,29.72,47.74,66.96,11.1
+"Counter-Strike, who wins",Counter-Strike: KUUSAMO.gg vs LPH Gaming (BO3) - ESEA Advanced Europe Playoffs,3264.9,40,67.46,83.53,87.83,25.39,56.54,68.41,14.27,35.98,54.69,13.4
+"Counter-Strike, who wins",Counter-Strike: Legacy vs FURIA (BO3) - FISSURE PLAYGROUND Group B,354020.22,40,96.46,97.45,97.49,87.45,95.6,96.14,76.01,92.17,94.23,13.55
+"Counter-Strike, who wins",Counter-Strike: MADMAN vs MASQ (BO3) - CCT Europe Contenders #9 Playoffs,2322.39,42,44.31,72.78,77.6,10.66,38.36,48.36,5.33,21.64,30.19,10.86
+"Counter-Strike, who wins",Counter-Strike: Marsborne vs Without a Roof (BO3) - NSTLGA League Playoffs,3898.86,30,60.38,77.98,81.59,33.21,51.33,60.38,20.61,36.33,48.66,11.5
+"Counter-Strike, who wins",Counter-Strike: NAVI Junior vs OLDBOYS- (BO3) - ESEA Advanced Europe Playoffs,8468.23,50,57.91,75.83,81.37,20.29,43.67,56.47,11.52,27.52,39.35,15.98
+"Counter-Strike, who wins",Counter-Strike: NIP vs Inner Circle Esports (BO3) - PGL Masters Bucharest: European Qualifier Playoffs,25137.34,58,92.29,95.52,95.82,67.9,90.52,92.35,49.67,79.59,86.29,16.42
+"Counter-Strike, who wins",Counter-Strike: Nemiga vs K27 (BO3) - 1win Private Club #1: Closed Qualifier Playoffs,40727.45,84,93.53,96.66,96.76,75.05,91.81,93.89,63.03,83.51,88.62,12.36
+"Counter-Strike, who wins",Counter-Strike: Noir Verse vs ex-Zero Tenacity (BO3) - CCT Europe Challengers Series Playoffs,10103.2,50,47.96,85.72,90.12,11.54,36.08,54.79,5.81,17.76,31.55,17.92
+"Counter-Strike, who wins",Counter-Strike: Nuclear TigeRES vs BET-M 33 (BO3) - PGL Masters Bucharest: European Qualifier Playoffs,16558.77,56,66.18,88.41,90.5,38.1,61.59,71.06,27.83,46.82,55.29,11.65
+"Counter-Strike, who wins",Counter-Strike: Orgless vs Finishers (BO3) - PGL Masters Bucharest: Oceanic Qualifier Playoffs,146.05,116,98.27,98.3,98.6,98.06,98.07,98.33,90.79,91.03,98.17,0.0
+"Counter-Strike, who wins",Counter-Strike: PARIVISION vs magic (BO3) - FISSURE PLAYGROUND Group B,95834.06,52,94.96,96.92,96.96,83.56,94.53,95.15,71.49,89.54,92.55,16.1
+"Counter-Strike, who wins",Counter-Strike: ReThink vs Misa Esports (BO3) - NODWIN Clutch Series Play-In Group C,1717.31,52,99.0,99.0,99.0,98.9,98.95,99.0,97.78,98.6,99.0,0.0
+"Counter-Strike, who wins",Counter-Strike: Regnum4Games vs Huskies eSport (BO3) - DACH CS Masters Regular Season,245.91,18,40.92,51.59,58.23,8.93,28.72,39.71,4.47,15.02,21.75,9.17
+"Counter-Strike, who wins",Counter-Strike: Revenge vs Legion (BO3) - PGL Masters Bucharest: West Asian Qualifier Playoffs,612.3,26,31.98,57.2,64.61,6.41,22.34,36.39,3.2,10.66,19.14,12.53
+"Counter-Strike, who wins",Counter-Strike: Revise vs Teletubisie (BO3) - Exort Fiesta Closed Qualifier: Series #2 Play-In,18284.86,48,64.56,82.57,86.28,22.33,51.88,65.39,11.94,29.94,46.82,14.65
+"Counter-Strike, who wins",Counter-Strike: SAW vs 6666 (BO1) - Roman Imperium Cup Group B,2333.12,2,85.07,54.44,61.54,41.85,29.53,44.27,20.93,19.0,41.97,21.5
+"Counter-Strike, who wins",Counter-Strike: SINQU Rehti vs ENCE Prospects (BO3) - United21 Group A,378.17,16,51.41,69.39,79.32,15.78,37.85,51.2,7.9,22.8,35.87,10.94
+"Counter-Strike, who wins",Counter-Strike: STATE vs 6666 (BO1) - Roman Imperium Cup Group B,1598.81,2,49.12,-17.58,2.76,10.98,-44.99,-26.96,5.49,-22.27,-8.47,70.5
+"Counter-Strike, who wins",Counter-Strike: ShindeN vs Turma do Pagode (BO3) - PGL Masters Bucharest: South American Closed Qualifier Playoffs,48541.55,76,79.71,89.86,91.14,47.19,73.14,80.16,31.11,58.61,68.74,12.7
+"Counter-Strike, who wins",Counter-Strike: Sinners vs Nemiga (BO3) - PGL Masters Bucharest: European Qualifier Playoffs,99366.66,84,95.28,96.88,96.97,77.1,94.16,95.01,58.33,88.36,91.73,15.69
+"Counter-Strike, who wins",Counter-Strike: Sinners vs Nuclear TigeRES (BO3) - 1win Private Club #1: Closed Qualifier Playoffs,187055.95,64,87.29,93.99,94.32,61.32,81.61,85.89,44.45,66.45,75.45,16.52
+"Counter-Strike, who wins",Counter-Strike: TEAM ASCEND vs Inner Circle Prospect (BO3) - United21 Group A,5534.53,36,55.09,73.29,78.06,20.37,40.21,56.76,11.86,25.07,41.77,14.67
+"Counter-Strike, who wins",Counter-Strike: TEIKO vs Gothboiclique (BO1) - Roman Imperium Cup Group A,2294.13,8,35.29,46.01,50.05,15.0,31.99,40.67,10.75,21.78,28.95,12.0
+"Counter-Strike, who wins",Counter-Strike: TEIKO vs REVENIX (BO1) - Roman Imperium Cup Group A,48.06,6,15.94,30.53,47.73,3.19,7.1,12.58,1.59,3.55,6.29,12.17
+"Counter-Strike, who wins",Counter-Strike: TEIKO vs maybe (BO1) - Roman Imperium Cup Group A,4138.92,120,83.59,85.98,96.34,25.37,30.33,90.72,13.37,17.22,61.93,1.08
+"Counter-Strike, who wins",Counter-Strike: The Golden Horde vs pivstar (BO3) - CCT Europe Contenders #9 Playoffs,8109.05,22,42.0,49.89,56.9,14.69,32.76,38.62,7.5,21.84,30.04,12.68
+"Counter-Strike, who wins",Counter-Strike: gothboiclique vs Quintessence (BO3) - CCT Europe Contenders #9 Playoffs,6453.21,54,47.66,82.29,85.89,12.12,44.65,55.55,6.06,25.48,33.43,15.58
+"Counter-Strike, who wins",Counter-Strike: largadosypelados vs TEIKO (BO1) - Roman Imperium Cup Group A,11150.11,160,90.05,93.53,94.81,53.56,63.29,91.9,27.75,34.74,88.03,1.67
+"Counter-Strike, who wins",Counter-Strike: maybe vs Gothboiclique (BO1) - Roman Imperium Cup Group A,112.69,4,39.7,51.58,54.12,19.02,23.33,25.25,9.51,13.56,14.51,14.75
+"Counter-Strike, who wins",Counter-Strike: maybe vs REVENIX (BO1) - Roman Imperium Cup Group A,214.48,4,35.27,29.3,31.76,15.4,14.63,25.66,7.88,9.01,24.29,12.23
+"Counter-Strike, who wins",Counter-Strike: megoshort vs Misa Esports (BO3) - CCT Europe Challengers Series Playoffs,21194.6,60,71.61,89.5,91.48,40.6,61.55,71.28,27.16,42.8,56.52,15.27
+"Counter-Strike, who wins",Counter-Strike: paiN vs Back to Back  (BO3) - PGL Masters Bucharest: South American Closed Qualifier Playoffs,16299.41,48,71.58,86.87,88.73,49.23,62.84,70.55,36.81,52.29,59.29,10.45
+"NBA, point spread",Bucks vs. Grizzlies,21146.38,32,94.36,96.74,96.97,86.43,92.92,94.41,74.75,88.36,91.29,16.82
+"NBA, point spread",Hawks vs. Trail Blazers,13108.63,50,87.5,91.62,92.1,69.39,84.3,86.52,56.57,77.72,81.35,17.9
+"NBA, point spread",Hornets vs. Wizards,8421.88,46,92.63,94.01,94.41,80.27,89.4,90.73,68.77,85.18,87.32,20.33
+"NBA, point spread",Knicks vs. Heat,16366.18,54,92.84,95.8,96.07,83.53,90.8,92.11,71.09,86.45,88.54,11.89
+"NBA, point spread",Magic vs. 76ers,35729.55,40,78.96,78.75,78.84,50.7,65.33,66.6,40.25,52.84,55.2,10.5
+"NBA, point spread",Nuggets vs. Jazz,11648.6,46,93.89,97.16,97.56,84.52,93.08,94.0,74.4,89.64,91.03,14.98
+"NBA, point spread",Timberwolves vs. Suns,62859.51,38,83.19,78.96,79.63,55.89,64.68,68.51,46.51,53.95,55.91,21.18
+"NBA, point spread",Warriors vs. Cavaliers,18742.09,46,91.98,95.66,95.84,80.84,91.26,92.45,69.69,87.51,89.22,13.22
+"NBA, total points",Bucks vs. Grizzlies,68913.9,44,82.77,89.65,90.13,55.15,76.71,81.91,48.75,60.66,66.17,16.57
+"NBA, total points",Hawks vs. Trail Blazers,18021.92,50,94.7,96.94,97.06,86.6,94.43,95.21,76.21,92.21,93.31,9.74
+"NBA, total points",Hornets vs. Wizards,35578.66,44,91.6,95.21,95.35,83.14,91.38,92.26,75.16,87.75,89.74,12.84
+"NBA, total points",Knicks vs. Heat,36651.72,24,92.75,96.03,96.83,82.24,91.8,93.33,72.0,88.99,91.03,13.25
+"NBA, total points",Magic vs. 76ers,7303.56,48,82.8,87.71,88.39,55.34,75.73,79.05,41.74,63.18,67.63,12.29
+"NBA, total points",Nuggets vs. Jazz,44134.88,38,81.15,87.88,88.17,54.99,77.64,79.55,44.85,66.91,70.92,12.03
+"NBA, total points",Timberwolves vs. Suns,27374.5,24,84.74,86.57,87.15,62.44,76.54,79.24,52.35,65.48,69.18,22.96
+"NBA, total points",Warriors vs. Cavaliers,12674.47,46,94.84,96.75,96.91,85.87,93.72,94.78,74.62,89.78,92.6,9.7
+"NBA, who wins",Bucks vs. Grizzlies,28043.91,18,96.93,98.12,98.12,93.55,96.53,97.28,90.15,94.98,96.27,10.13
+"NBA, who wins",Hawks vs. Trail Blazers,1709923.94,44,97.88,98.45,98.47,96.03,97.86,97.91,94.84,97.35,97.45,20.85
+"NBA, who wins",Hornets vs. Wizards,513279.61,48,98.16,98.39,98.49,96.79,98.12,98.22,95.58,97.74,97.92,21.58
+"NBA, who wins",Magic vs. 76ers,750912.94,50,97.93,98.46,98.48,96.55,97.98,98.1,95.07,97.4,97.69,9.0
+"NBA, who wins",Nuggets vs. Jazz,1067742.03,44,98.17,98.53,98.53,96.45,98.17,98.17,95.02,97.82,97.87,10.23
+"NBA, who wins",Warriors vs. Cavaliers,1360868.48,50,98.65,98.83,98.85,97.55,98.63,98.67,96.56,98.23,98.36,16.45
+"UFC, who wins","UFC 330: Charles Johnson vs. Eduardo Chapolin (Catchweight, Prelims)",197039.28,74,98.78,98.61,98.67,97.72,98.07,98.31,95.84,97.36,98.03,0.65
+"UFC, who wins","UFC 330: Chidi Njokuani vs. Joel Álvarez (Welterweight, Prelims)",245867.77,86,98.63,98.42,98.5,98.35,97.93,98.23,98.21,97.63,97.88,3.08
+"UFC, who wins","UFC 330: Dustin Stoltzfus vs. Mansur Abdul-Malik (Middleweight, Prelims)",451942.42,112,97.93,97.94,97.94,96.88,97.04,97.9,95.43,95.98,97.72,0.71
+"UFC, who wins","UFC 330: Eric McConico vs. Donte Johnson (Middleweight, Early Prelims)",25655.16,60,97.79,98.07,98.27,97.5,97.69,97.94,96.83,97.07,97.75,0.53
+"UFC, who wins","UFC 330: Islam Makhachev vs. Ian Machado Garry (Welterweight, Main Card)",2617308.3,166,98.6,98.56,98.56,98.5,98.51,98.51,98.27,98.47,98.48,0.81
+"UFC, who wins","UFC 330: Jalin Turner vs. Kauê Fernandes (Lightweight, Prelims)",563734.42,122,98.98,98.97,98.99,98.86,98.89,98.98,98.59,98.7,98.97,0.22
+"UFC, who wins","UFC 330: Mackenzie Dern vs. Gillian Robertson (Women's Strawweight, Main Card)",1875366.3,144,98.86,98.8,98.8,98.82,98.72,98.73,98.77,98.67,98.69,2.1
+"Weather, New York (July)",Highest temperature in NYC on July 15?,12469.78,980,69.18,80.84,92.2,31.66,46.22,73.02,18.41,32.51,57.17,1.96
+"Weather, New York (July)",Highest temperature in NYC on July 16?,12341.55,484,59.13,76.36,87.72,26.08,41.92,62.63,14.86,29.83,46.1,2.72
+"Weather, New York (July)",Highest temperature in NYC on July 17?,11918.16,1044,57.93,70.38,84.98,25.33,39.42,61.73,14.33,27.61,47.58,1.86
+"Weather, world cities (Dec)",Highest temperature in Hong Kong on December 12?,19815.69,1082,31.48,49.43,70.8,7.57,17.97,35.32,3.8,9.78,20.89,3.45
+"Weather, world cities (Dec)",Highest temperature in London on December 12?,7058.84,1280,46.19,64.92,85.32,11.37,24.79,51.18,5.72,13.03,32.66,2.26
+"Weather, world cities (Dec)",Highest temperature in Los Angeles on December 12?,4543.07,1286,51.58,68.56,88.07,12.78,25.7,57.24,6.41,13.39,37.41,1.46
+"Weather, world cities (Dec)",Highest temperature in NYC on December 12?,5454.12,1436,44.71,62.04,84.5,10.78,21.38,50.62,5.44,11.18,30.53,1.4
+"Weather, world cities (Dec)",Highest temperature in Sao Paulo on December 12?,2776.75,1014,31.48,42.94,68.58,7.23,14.55,35.26,3.61,7.53,20.51,1.09
+"Weather, world cities (Dec)",Highest temperature in Seoul (Incheon) on December 13?,2052.17,1044,44.12,60.39,81.58,13.61,23.57,49.32,6.93,13.38,32.05,1.92
+"Weather, world cities (Dec)",Highest temperature in Shanghai on December 13?,4748.23,1060,33.59,51.35,75.6,8.61,17.45,38.17,4.39,9.62,22.67,2.35
+"Weather, world cities (Dec)",Highest temperature in Tokyo on December 13?,5274.61,1134,47.35,65.61,86.61,13.51,24.87,53.35,6.84,14.29,34.21,1.75
+"Weather, world cities (Dec)",Highest temperature in Wellington on December 13?,5720.06,552,30.62,52.11,65.87,8.35,18.18,32.46,4.55,9.15,18.79,2.94
+"World Cup, who wins",France vs. England,1476823.03,4,98.9,98.9,98.9,98.9,98.9,98.9,98.81,98.84,98.84,34.5
+"World Cup, who wins",Spain vs. Argentina,3125034.38,46,99.65,99.68,99.68,99.43,99.55,99.55,99.22,99.34,99.36,9.61

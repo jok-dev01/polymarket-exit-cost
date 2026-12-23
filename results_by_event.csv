@@ -1,0 +1,707 @@
+group,event,volume,moments,back_per_100_at_1000,back_per_100_at_5000,back_per_100_at_10000,percent_not_sold_at_1000
+"Baseball, run spread",Baltimore Orioles vs. Cincinnati Reds,7143.852800000001,64,81.4,66.1,51.9,3.2
+"Baseball, run spread",Boston Red Sox vs. Los Angeles Angels,13875.64616,32,92.9,74.4,62.4,0.0
+"Baseball, run spread",Chicago White Sox vs. Cleveland Guardians,10807.019020000002,76,87.9,74.7,63.5,1.7
+"Baseball, run spread",Detroit Tigers vs. Texas Rangers,12900.43978,58,86.3,74.3,63.7,0.0
+"Baseball, run spread",Miami Marlins vs. Athletics,20321.648589999997,46,87.7,73.9,64.3,0.0
+"Baseball, run spread",Milwaukee Brewers vs. Arizona Diamondbacks,9523.63263,62,92.6,76.9,62.8,1.6
+"Baseball, run spread",Minnesota Twins vs. New York Yankees,144.24696,36,76.8,62.9,51.5,5.1
+"Baseball, run spread",New York Mets vs. Atlanta Braves,30477.103119999996,102,87.6,84.0,78.6,3.0
+"Baseball, run spread",Philadelphia Phillies vs. Kansas City Royals,21472.0132,46,85.1,74.0,63.7,1.7
+"Baseball, run spread",Pittsburgh Pirates vs. Washington Nationals,3761.7140799999997,74,85.2,75.7,66.5,1.4
+"Baseball, run spread",San Diego Padres vs. Los Angeles Dodgers,122848.60188999999,54,93.1,88.3,79.6,0.8
+"Baseball, run spread",San Francisco Giants vs. Colorado Rockies,17850.93799,58,89.5,83.2,76.0,0.0
+"Baseball, run spread",St. Louis Cardinals vs. Chicago Cubs,51082.80398999999,64,82.6,74.0,62.9,5.5
+"Baseball, run spread",Tampa Bay Rays vs. Houston Astros,7285.2075700000005,66,86.8,72.7,60.4,1.5
+"Baseball, run spread",Toronto Blue Jays vs. Seattle Mariners,2876.4343,44,89.4,80.0,74.9,2.1
+"Baseball, total runs",Baltimore Orioles vs. Cincinnati Reds,14415.577229999999,20,79.9,60.4,49.8,5.6
+"Baseball, total runs",Boston Red Sox vs. Los Angeles Angels,5197.254,48,78.3,61.0,47.9,1.0
+"Baseball, total runs",Chicago White Sox vs. Cleveland Guardians,7391.399300000001,50,69.1,52.5,41.6,4.1
+"Baseball, total runs",Detroit Tigers vs. Texas Rangers,7340.9000099999985,38,86.0,81.0,73.1,1.7
+"Baseball, total runs",Miami Marlins vs. Athletics,21619.86137,58,73.2,56.8,44.7,4.8
+"Baseball, total runs",Milwaukee Brewers vs. Arizona Diamondbacks,20875.23771,54,87.0,78.2,70.4,3.5
+"Baseball, total runs",Minnesota Twins vs. New York Yankees,5138.30488,64,76.5,66.0,54.5,6.2
+"Baseball, total runs",New York Mets vs. Atlanta Braves,12117.37408,88,87.7,81.4,76.1,3.0
+"Baseball, total runs",Philadelphia Phillies vs. Kansas City Royals,1073.0099599999999,48,86.1,72.5,56.7,1.1
+"Baseball, total runs",Pittsburgh Pirates vs. Washington Nationals,72282.22664000001,68,89.3,81.7,71.1,2.2
+"Baseball, total runs",San Diego Padres vs. Los Angeles Dodgers,4468.25668,40,81.0,63.6,51.5,5.2
+"Baseball, total runs",San Francisco Giants vs. Colorado Rockies,21676.622320000002,72,81.4,73.3,65.7,3.0
+"Baseball, total runs",St. Louis Cardinals vs. Chicago Cubs,12429.12103,48,88.8,75.1,62.5,0.0
+"Baseball, total runs",Tampa Bay Rays vs. Houston Astros,5496.107029999999,18,75.2,56.8,42.2,2.3
+"Baseball, total runs",Toronto Blue Jays vs. Seattle Mariners,28975.109930000006,42,79.7,64.9,56.0,3.3
+"Baseball, who wins",Baltimore Orioles vs. Cincinnati Reds,215280.55577000004,48,92.4,87.3,82.9,0.0
+"Baseball, who wins",Boston Red Sox vs. Los Angeles Angels,104240.66609,34,93.1,87.9,79.1,0.0
+"Baseball, who wins",Chicago White Sox vs. Cleveland Guardians,251704.56888,58,93.8,86.9,82.7,0.0
+"Baseball, who wins",Detroit Tigers vs. Texas Rangers,104005.47167,36,95.2,93.6,91.5,0.0
+"Baseball, who wins",Miami Marlins vs. Athletics,155883.65892999998,38,94.7,91.3,87.1,1.2
+"Baseball, who wins",Milwaukee Brewers vs. Arizona Diamondbacks,160138.89177,56,92.9,85.0,82.0,0.0
+"Baseball, who wins",Minnesota Twins vs. New York Yankees,223400.7744,38,97.9,95.3,92.6,0.0
+"Baseball, who wins",New York Mets vs. Atlanta Braves,782763.43793,98,95.4,93.0,91.9,0.0
+"Baseball, who wins",Philadelphia Phillies vs. Kansas City Royals,285223.68062,40,93.8,86.8,78.1,0.0
+"Baseball, who wins",Pittsburgh Pirates vs. Washington Nationals,269880.51798,72,96.6,89.5,85.5,0.0
+"Baseball, who wins",San Diego Padres vs. Los Angeles Dodgers,226398.72982,44,91.5,85.8,82.5,0.0
+"Baseball, who wins",San Francisco Giants vs. Colorado Rockies,118622.32674,70,87.2,79.7,76.6,0.4
+"Baseball, who wins",St. Louis Cardinals vs. Chicago Cubs,301215.05682999996,88,95.5,92.1,88.7,0.3
+"Baseball, who wins",Tampa Bay Rays vs. Houston Astros,626115.44636,64,86.9,79.8,74.0,0.5
+"Baseball, who wins",Toronto Blue Jays vs. Seattle Mariners,72123.71811,32,98.1,97.4,96.0,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 10:00PM-10:05PM ET",26632.151830000003,6,93.8,84.1,70.4,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 10:05PM-10:10PM ET",39685.1224,4,97.2,86.7,71.7,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 10:10PM-10:15PM ET",5097.794400000001,4,95.2,80.9,65.4,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 10:15PM-10:20PM ET",14550.4745,8,95.1,80.8,67.7,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 10:20PM-10:25PM ET",38402.7639,2,96.1,82.5,62.4,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 10:25PM-10:30PM ET",40421.2101,8,94.5,83.8,67.7,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 10:30PM-10:35PM ET",21872.350599999998,8,97.5,90.0,76.6,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 10:35PM-10:40PM ET",57818.24498,4,91.2,72.2,56.7,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 10:40PM-10:45PM ET",38769.272209999996,2,94.8,80.0,59.0,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 10:45PM-10:50PM ET",22660.7043,2,95.8,84.8,65.7,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 10:50PM-10:55PM ET",3762.83921,2,96.3,83.6,62.6,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 10:55PM-11:00PM ET",38801.1441,2,95.7,80.7,61.8,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 11:00PM-11:05PM ET",49801.40610000001,6,89.7,75.6,56.8,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 11:05PM-11:10PM ET",40090.723159999994,2,96.5,85.2,65.7,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 11:10PM-11:15PM ET",2995.2037,2,95.4,83.5,63.1,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 11:15PM-11:20PM ET",4660.122,4,94.9,79.6,62.2,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 11:20PM-11:25PM ET",45108.529,4,93.7,79.9,61.8,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 11:25PM-11:30PM ET",34663.36333,2,94.8,79.7,60.0,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 11:30PM-11:35PM ET",52503.16782999999,2,96.3,80.9,61.3,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 11:35PM-11:40PM ET",5363.2181,4,89.9,71.1,57.1,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 11:40PM-11:45PM ET",25058.8887,2,95.5,79.4,61.0,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 11:45PM-11:50PM ET",30934.5026,2,94.0,77.6,61.8,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 11:50PM-11:55PM ET",21063.1523,6,95.2,83.5,68.7,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 11:55PM-12:00AM ET",6087.67274,4,96.9,87.8,74.9,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 7:00PM-7:05PM ET",20017.7501,4,95.2,86.5,68.2,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 7:05PM-7:10PM ET",52382.3444,2,95.9,82.9,59.6,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 7:10PM-7:15PM ET",3184.7508,4,88.5,71.3,56.7,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 7:15PM-7:20PM ET",18877.56016,2,93.7,77.4,61.6,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 7:20PM-7:25PM ET",20261.16982,8,91.9,76.2,61.4,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 7:25PM-7:30PM ET",4107.2657,6,96.6,80.5,68.0,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 7:30PM-7:35PM ET",5145.776400000001,2,97.0,86.6,63.6,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 7:35PM-7:40PM ET",26690.3464,6,94.5,81.3,66.2,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 7:40PM-7:45PM ET",26524.1771,8,93.6,80.3,64.6,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 7:45PM-7:50PM ET",5564.1214,6,96.0,89.2,79.1,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 7:50PM-7:55PM ET",18836.319600000003,4,96.2,87.1,68.5,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 8:00PM-8:05PM ET",25493.952210000003,6,97.3,87.6,70.7,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 8:05PM-8:10PM ET",21327.246679999997,2,95.5,80.0,61.7,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 8:10PM-8:15PM ET",2103.42916,4,95.6,84.6,67.2,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 8:15PM-8:20PM ET",27639.15677,2,96.4,85.8,65.9,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 8:20PM-8:25PM ET",16183.666879999997,4,97.1,87.5,70.2,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 8:25PM-8:30PM ET",4537.76001,2,96.4,84.8,65.2,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 8:30PM-8:35PM ET",29576.04986,4,94.2,79.3,62.3,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 8:35PM-8:40PM ET",2511.9538000000002,2,95.8,67.2,57.6,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 8:40PM-8:45PM ET",31904.8134,2,96.6,86.3,67.2,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 8:45PM-8:50PM ET",14690.3946,2,96.5,86.6,67.1,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 8:50PM-8:55PM ET",17690.235,2,93.9,82.5,61.6,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 8:55PM-9:00PM ET",7249.3322,4,97.2,84.7,68.4,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 9:00PM-9:05PM ET",23632.73877,2,82.4,67.5,52.1,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 9:05PM-9:10PM ET",26971.9095,6,92.7,81.0,67.5,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 9:10PM-9:15PM ET",3167.09019,6,92.1,73.7,60.9,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 9:15PM-9:20PM ET",3100.73209,2,96.8,86.6,66.4,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 9:20PM-9:25PM ET",18008.43115,2,96.0,85.6,66.6,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 9:25PM-9:30PM ET",30128.243009999995,4,94.6,81.4,64.8,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 9:30PM-9:35PM ET",27846.7249,4,87.5,69.4,56.3,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 9:35PM-9:40PM ET",5985.3236,6,97.0,90.1,78.1,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 9:40PM-9:45PM ET",21588.52753,6,97.0,86.7,70.4,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 9:45PM-9:50PM ET",9514.009450000001,4,92.8,79.8,67.3,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 9:50PM-9:55PM ET",4752.53247,2,95.8,79.5,63.3,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 11, 9:55PM-10:00PM ET",23187.16049,4,95.3,80.7,64.0,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 10:00AM-10:05AM ET",26150.021740000004,2,94.8,81.3,60.6,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 10:05AM-10:10AM ET",35321.2286,2,89.7,69.3,54.0,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 10:10AM-10:15AM ET",2981.9236,6,87.7,68.8,57.9,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 10:15AM-10:20AM ET",6602.829320000001,6,91.3,75.1,60.2,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 10:20AM-10:25AM ET",35194.01383,2,94.9,78.4,60.9,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 10:25AM-10:30AM ET",25048.596899999997,6,91.9,74.3,60.7,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 10:30AM-10:35AM ET",5133.2796499999995,6,90.6,73.7,59.4,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 10:35AM-10:40AM ET",20156.360099999998,6,78.6,57.4,43.7,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 10:40AM-10:45AM ET",4225.10325,2,97.6,84.0,62.4,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 10:45AM-10:50AM ET",23342.35257,8,90.1,70.9,55.9,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 10:50AM-10:55AM ET",25911.0539,8,89.3,66.9,53.0,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 10:55AM-11:00AM ET",4713.4204,4,92.0,75.1,60.4,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 11:00AM-11:05AM ET",32695.64617,2,96.0,80.4,61.8,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 11:05AM-11:10AM ET",23280.964,4,95.8,82.2,63.3,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 11:10AM-11:15AM ET",22765.926,8,91.0,74.9,58.7,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 11:15AM-11:20AM ET",16936.2021,2,96.3,80.8,62.5,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 11:20AM-11:25AM ET",34651.28849,2,93.5,74.9,55.3,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 11:25AM-11:30AM ET",16768.3078,2,96.1,79.1,59.1,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 11:30AM-11:35AM ET",12094.35574,8,94.4,77.8,62.3,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 11:35AM-11:40AM ET",13854.3442,8,94.2,82.8,66.6,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 11:40AM-11:45AM ET",3586.75329,2,87.7,64.8,48.1,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 11:45AM-11:50AM ET",9393.1567,6,93.7,80.8,64.0,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 11:50AM-11:55AM ET",52314.633799999996,4,92.6,80.4,69.1,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 11:55AM-12:00PM ET",55218.90253000001,6,94.0,81.1,65.5,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 12:00AM-12:05AM ET",19870.2028,10,94.5,82.3,69.9,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 12:00PM-12:05PM ET",48426.275299999994,2,92.5,72.4,56.1,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 12:05AM-12:10AM ET",19471.975000000002,4,96.6,81.7,65.1,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 12:05PM-12:10PM ET",45715.9874,8,85.2,61.7,46.3,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 12:10AM-12:15AM ET",9535.8,8,94.9,80.8,64.0,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 12:10PM-12:15PM ET",10778.982199999999,4,88.2,62.6,47.8,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 12:15AM-12:20AM ET",1444.1498,2,96.4,84.3,65.1,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 12:15PM-12:20PM ET",30169.3429,6,92.5,70.6,52.9,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 12:20AM-12:25AM ET",28371.1977,4,96.3,85.2,70.0,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 12:20PM-12:25PM ET",41209.3376,8,89.2,73.5,55.2,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 12:25AM-12:30AM ET",14041.9692,8,96.6,84.2,70.5,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 12:25PM-12:30PM ET",12270.397700000001,2,95.3,63.5,43.2,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 12:30AM-12:35AM ET",6727.238380000001,4,93.9,77.6,60.6,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 12:30PM-12:35PM ET",27722.44516,2,94.6,59.7,41.3,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 12:35PM-12:40PM ET",9732.426599999999,2,95.4,60.6,41.4,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 12:40AM-12:45AM ET",20901.837399999997,4,95.3,78.8,59.0,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 12:40PM-12:45PM ET",11925.8939,4,93.8,66.6,46.7,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 12:45AM-12:50AM ET",5852.1019,2,96.6,84.3,63.2,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 12:45PM-12:50PM ET",32558.247600000002,2,65.8,47.0,34.2,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 12:50AM-12:55AM ET",23141.5097,8,95.2,75.6,60.3,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 12:50PM-12:55PM ET",13462.670399999999,8,91.2,67.9,46.0,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 12:55AM-1:00AM ET",3622.15372,6,96.0,84.1,68.3,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 12:55PM-1:00PM ET",24105.186199999996,4,91.3,72.0,50.8,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 1:00AM-1:05AM ET",21436.651700000002,2,95.4,79.2,63.8,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 1:00PM-1:05PM ET",39851.8109,6,90.2,71.8,49.9,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 1:05AM-1:10AM ET",6296.5863,6,96.5,86.9,72.6,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 1:05PM-1:10PM ET",7072.3238,6,78.9,47.4,31.6,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 1:10AM-1:15AM ET",26891.987300000004,4,92.7,75.2,61.3,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 1:10PM-1:15PM ET",2932.80288,2,90.0,45.0,32.8,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 1:15AM-1:20AM ET",26818.36239,2,96.0,80.8,62.6,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 1:15PM-1:20PM ET",6047.75799,2,95.0,59.1,40.8,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 1:20AM-1:25AM ET",26153.126900000003,2,93.7,78.2,61.1,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 1:20PM-1:25PM ET",29116.004999999997,6,90.8,64.1,52.0,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 1:25AM-1:30AM ET",25392.8968,4,87.4,70.6,50.8,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 1:30AM-1:35AM ET",7873.10442,6,95.1,82.5,65.4,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 1:30PM-1:35PM ET",19963.0665,6,91.6,60.5,46.7,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 1:35AM-1:40AM ET",9702.34128,6,94.7,82.5,71.8,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 1:35PM-1:40PM ET",9736.539,2,85.0,48.9,34.5,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 1:40AM-1:45AM ET",19484.141499999998,2,95.6,82.1,61.3,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 1:45AM-1:50AM ET",21533.8502,10,86.9,71.2,56.4,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 1:45PM-1:50PM ET",27417.03927,2,92.1,64.5,42.6,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 1:50PM-1:55PM ET",13165.519970000001,8,89.6,65.9,52.6,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 1:55AM-2:00AM ET",3888.9229,4,96.3,79.5,61.9,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 1:55PM-2:00PM ET",27384.6904,6,96.2,71.2,53.1,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 2:00AM-2:05AM ET",7889.27181,6,96.3,86.7,72.0,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 2:00PM-2:05PM ET",9036.71284,2,94.3,54.7,38.5,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 2:05AM-2:10AM ET",33561.4627,8,94.1,83.7,70.7,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 2:05PM-2:10PM ET",19796.4266,4,91.7,64.4,49.6,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 2:10AM-2:15AM ET",17941.422860000002,6,96.3,81.6,64.2,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 2:10PM-2:15PM ET",88788.42747,2,94.9,57.0,39.5,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 2:15AM-2:20AM ET",21835.814300000005,8,96.8,86.9,74.0,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 2:15PM-2:20PM ET",23724.365299999998,2,55.4,32.8,25.9,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 2:20AM-2:25AM ET",10410.016950000001,4,95.7,83.6,67.4,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 2:20PM-2:25PM ET",27919.2872,4,88.5,54.1,34.2,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 2:25AM-2:30AM ET",6349.1844,2,92.3,75.6,60.9,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 2:25PM-2:30PM ET",43794.217699999994,10,74.1,48.9,32.0,2.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 2:30AM-2:35AM ET",3299.1670599999998,2,95.6,81.2,62.6,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 2:30PM-2:35PM ET",18288.8006,8,74.2,45.0,32.3,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 2:35AM-2:40AM ET",21063.132599999997,8,96.3,84.2,71.0,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 2:35PM-2:40PM ET",14426.422499999999,6,90.1,65.8,47.7,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 2:40AM-2:45AM ET",10985.3115,8,90.1,78.5,65.3,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 2:40PM-2:45PM ET",41988.359150000004,4,87.0,68.5,57.8,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 2:45AM-2:50AM ET",4163.77445,4,94.9,82.7,65.3,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 2:45PM-2:50PM ET",15880.070999999998,6,84.3,53.7,35.1,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 2:50AM-2:55AM ET",6437.749599999999,8,94.1,80.7,67.1,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 2:50PM-2:55PM ET",35648.1601,2,81.4,38.8,29.4,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 2:55AM-3:00AM ET",29985.03864,10,89.5,70.8,58.1,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 2:55PM-3:00PM ET",54216.80993,4,78.6,48.6,37.8,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 3:00AM-3:05AM ET",9597.9513,8,96.3,87.1,72.3,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 3:00PM-3:05PM ET",29306.800300000003,6,84.5,63.3,42.7,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 3:05AM-3:10AM ET",26112.750689999997,4,96.2,82.0,63.5,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 3:05PM-3:10PM ET",12653.8858,8,84.1,57.8,43.2,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 3:10PM-3:15PM ET",23529.22,4,83.7,47.7,30.8,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 3:15AM-3:20AM ET",29770.6083,8,85.9,72.4,57.0,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 3:15PM-3:20PM ET",23849.9061,8,88.7,62.4,44.7,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 3:20AM-3:25AM ET",24119.308559999998,2,95.7,82.2,61.2,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 3:20PM-3:25PM ET",29285.485199999996,6,85.9,54.0,41.4,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 3:25AM-3:30AM ET",11299.7179,2,96.1,83.6,62.7,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 3:25PM-3:30PM ET",20274.2591,6,88.5,56.7,39.5,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 3:30AM-3:35AM ET",2010.07807,2,96.4,80.9,62.5,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 3:30PM-3:35PM ET",9715.445800000001,8,91.9,64.5,39.3,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 3:35AM-3:40AM ET",9617.38,8,96.9,84.6,69.1,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 3:35PM-3:40PM ET",67053.1004,8,74.1,47.7,34.9,8.8
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 3:40AM-3:45AM ET",14757.408300000001,2,95.0,79.9,59.4,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 3:40PM-3:45PM ET",6487.73725,2,60.4,26.2,17.5,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 3:45AM-3:50AM ET",21584.2653,2,95.5,80.4,61.3,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 3:45PM-3:50PM ET",107808.89521,2,53.7,32.6,25.7,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 3:50AM-3:55AM ET",15335.971669999999,2,95.8,81.8,61.1,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 3:50PM-3:55PM ET",6134.8102,8,89.8,62.0,45.0,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 3:55AM-4:00AM ET",24934.6517,8,95.7,84.0,68.4,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 3:55PM-4:00PM ET",35263.577300000004,6,80.4,58.3,38.2,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 4:00AM-4:05AM ET",23378.877099999998,6,89.7,77.9,61.9,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 4:00PM-4:05PM ET",64199.0305,8,93.2,65.5,46.3,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 4:05AM-4:10AM ET",35321.6933,6,95.6,83.1,68.1,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 4:05PM-4:10PM ET",42085.86386,8,86.3,54.4,38.8,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 4:10AM-4:15AM ET",28672.47628,6,93.7,76.4,60.7,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 4:10PM-4:15PM ET",3586.46968,6,84.3,56.1,44.6,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 4:15AM-4:20AM ET",3946.76141,4,86.2,70.2,56.7,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 4:15PM-4:20PM ET",25437.8026,8,81.1,52.8,36.2,5.3
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 4:20AM-4:25AM ET",21855.5001,2,94.6,76.7,55.9,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 4:20PM-4:25PM ET",26297.9812,2,94.0,54.5,37.4,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 4:25AM-4:30AM ET",17649.24295,2,94.6,81.5,61.8,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 4:25PM-4:30PM ET",27443.213499999998,6,77.2,56.0,43.3,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 4:30AM-4:35AM ET",53193.68920000001,2,96.2,84.8,65.0,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 4:30PM-4:35PM ET",20559.166,6,93.4,69.5,48.9,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 4:35AM-4:40AM ET",13238.6186,10,94.9,84.0,70.2,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 4:35PM-4:40PM ET",23400.527950000003,2,93.0,58.6,40.3,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 4:40AM-4:45AM ET",6775.8566900000005,2,94.8,80.0,61.1,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 4:40PM-4:45PM ET",31278.661419999997,6,93.0,72.4,53.6,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 4:45AM-4:50AM ET",8278.1014,2,94.3,80.6,59.7,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 4:45PM-4:50PM ET",9134.5213,8,86.5,61.0,46.3,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 4:50AM-4:55AM ET",17977.3553,2,96.4,82.3,59.4,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 4:50PM-4:55PM ET",24479.446300000003,4,96.5,76.2,55.4,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 4:55AM-5:00AM ET",30097.3491,8,85.4,67.3,56.4,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 4:55PM-5:00PM ET",8002.4382,6,83.0,63.0,47.1,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 5:00AM-5:05AM ET",23840.2016,6,89.4,74.5,64.0,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 5:00PM-5:05PM ET",19917.67095,2,95.1,64.9,43.9,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 5:05AM-5:10AM ET",36310.6527,6,94.0,83.5,67.3,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 5:05PM-5:10PM ET",3570.0157,2,86.9,61.5,42.0,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 5:10AM-5:15AM ET",14272.640700000002,2,87.6,78.0,61.1,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 5:10PM-5:15PM ET",44928.5207,6,81.2,58.9,41.4,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 5:15AM-5:20AM ET",45667.6923,2,94.0,79.1,55.8,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 5:15PM-5:20PM ET",29246.063000000002,8,80.0,54.0,38.7,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 5:20AM-5:25AM ET",18030.67126,6,86.7,65.6,55.2,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 5:20PM-5:25PM ET",21726.1345,8,90.5,61.2,41.2,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 5:25AM-5:30AM ET",2876.9426000000003,4,95.5,84.5,67.4,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 5:25PM-5:30PM ET",50165.475990000006,2,89.1,61.9,38.1,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 5:30AM-5:35AM ET",22744.346899999997,6,89.0,75.3,62.5,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 5:30PM-5:35PM ET",9989.83795,6,89.6,62.8,45.3,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 5:35AM-5:40AM ET",1964.4084,2,95.7,82.9,63.0,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 5:35PM-5:40PM ET",10383.0296,2,93.1,67.3,45.4,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 5:40AM-5:45AM ET",7269.343999999999,2,95.4,78.3,56.4,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 5:40PM-5:45PM ET",8446.9497,10,90.1,64.3,42.4,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 5:45AM-5:50AM ET",23555.7712,2,96.3,83.7,62.8,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 5:45PM-5:50PM ET",8879.6361,6,90.8,68.7,49.9,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 5:50AM-5:55AM ET",18444.505400000002,4,93.9,74.6,58.0,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 5:50PM-5:55PM ET",19408.3129,4,77.3,38.3,25.9,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 5:55AM-6:00AM ET",22677.3964,2,96.3,82.6,63.6,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 5:55PM-6:00PM ET",35715.4835,2,87.5,58.9,41.3,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 6:00AM-6:05AM ET",1700.7786099999998,4,83.1,69.2,57.2,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 6:00PM-6:05PM ET",4810.56333,2,91.3,60.9,41.5,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 6:05AM-6:10AM ET",24710.298969999996,6,94.7,78.7,65.1,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 6:05PM-6:10PM ET",31139.90753,4,94.0,66.1,51.2,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 6:10AM-6:15AM ET",25076.5104,8,92.0,73.9,63.4,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 6:10PM-6:15PM ET",3819.31607,2,88.7,57.4,35.7,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 6:15AM-6:20AM ET",13464.0625,8,95.9,85.5,72.4,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 6:15PM-6:20PM ET",24358.5173,10,85.0,65.7,51.2,0.9
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 6:20AM-6:25AM ET",6717.366,2,95.4,79.8,61.9,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 6:20PM-6:25PM ET",12212.3358,8,91.8,73.6,55.4,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 6:25AM-6:30AM ET",24014.2613,10,88.4,73.1,61.7,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 6:25PM-6:30PM ET",33281.1766,6,81.1,55.9,40.3,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 6:30AM-6:35AM ET",38383.492,6,93.7,77.3,62.3,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 6:30PM-6:35PM ET",23096.721,10,91.6,67.1,48.6,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 6:35AM-6:40AM ET",12512.017899999999,8,95.5,84.7,69.6,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 6:35PM-6:40PM ET",24098.2482,8,92.8,72.5,54.2,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 6:40AM-6:45AM ET",5222.84303,4,95.6,80.4,67.4,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 6:40PM-6:45PM ET",9142.7864,6,92.8,75.5,58.5,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 6:45AM-6:50AM ET",29685.027559999995,4,95.3,80.1,61.4,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 6:45PM-6:50PM ET",24531.122070000005,8,93.5,75.8,56.9,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 6:50AM-6:55AM ET",15737.561700000002,8,96.9,87.9,72.4,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 6:50PM-6:55PM ET",27142.108529999998,6,96.4,75.3,58.4,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 6:55AM-7:00AM ET",10993.313600000001,8,95.6,83.1,68.8,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 6:55PM-7:00PM ET",6747.80056,8,93.1,70.0,54.7,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 7:00AM-7:05AM ET",13615.971700000002,10,92.7,76.7,61.4,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 7:05AM-7:10AM ET",17960.8247,6,96.4,83.3,65.8,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 7:10AM-7:15AM ET",29620.35329,6,95.3,81.7,66.5,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 7:15AM-7:20AM ET",26005.507099999995,10,89.2,68.7,53.2,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 7:20AM-7:25AM ET",25405.719999999998,4,93.0,74.9,57.9,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 7:25AM-7:30AM ET",5356.95237,6,90.7,70.9,55.9,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 7:30AM-7:35AM ET",65402.753130000005,4,91.1,70.3,57.3,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 7:35AM-7:40AM ET",3618.91766,2,87.7,58.2,43.4,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 7:40AM-7:45AM ET",30976.647100000002,4,95.7,82.5,67.9,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 7:45AM-7:50AM ET",26991.1345,6,93.5,78.3,61.6,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 7:50AM-7:55AM ET",45706.954,4,94.9,73.2,57.3,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 7:55AM-8:00AM ET",37786.729999999996,2,96.6,82.2,61.4,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 8:00AM-8:05AM ET",5225.05549,2,94.2,75.6,54.4,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 8:05AM-8:10AM ET",47042.97788,6,92.9,71.8,59.0,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 8:10AM-8:15AM ET",21653.51479,8,93.6,78.1,62.5,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 8:15AM-8:20AM ET",19546.563000000002,10,95.1,79.1,59.0,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 8:20AM-8:25AM ET",22388.09349,4,96.5,81.6,61.7,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 8:25AM-8:30AM ET",27652.6005,8,94.1,77.2,61.6,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 8:30AM-8:35AM ET",59268.3537,2,93.8,78.9,58.8,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 8:35AM-8:40AM ET",3317.8064000000004,4,95.1,72.8,56.6,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 8:40AM-8:45AM ET",23565.1298,4,89.2,71.8,54.0,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 8:45AM-8:50AM ET",13985.801360000001,8,89.2,77.3,62.0,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 8:50AM-8:55AM ET",8452.43151,2,93.1,81.2,62.9,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 8:55AM-9:00AM ET",14831.6831,2,94.1,73.9,58.1,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 9:00AM-9:05AM ET",22411.575100000002,2,96.0,82.5,62.5,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 9:05AM-9:10AM ET",19207.0323,8,92.6,80.3,65.1,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 9:10AM-9:15AM ET",47048.21333,2,96.1,81.4,60.1,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 9:15AM-9:20AM ET",60016.72440000001,6,97.7,88.0,71.1,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 9:20AM-9:25AM ET",69326.27580999999,8,90.6,70.5,59.2,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 9:25AM-9:30AM ET",30069.6041,6,88.2,71.1,59.9,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 9:30AM-9:35AM ET",12948.319220000001,6,93.5,80.7,64.7,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 9:35AM-9:40AM ET",25777.5284,8,92.5,82.3,67.7,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 9:40AM-9:45AM ET",42651.0852,10,88.4,71.6,59.7,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 9:45AM-9:50AM ET",5393.7282,8,90.4,73.1,56.9,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 9:50AM-9:55AM ET",9277.5822,8,91.5,78.5,65.9,0.0
+"Bitcoin 5-min, December","Bitcoin Up or Down - December 12, 9:55AM-10:00AM ET",12974.458900000001,6,92.3,79.8,60.7,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 14, 10:00PM-10:05PM ET",48907.54160000001,4,78.1,53.3,35.8,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 14, 10:05PM-10:10PM ET",39929.6924,6,71.6,47.7,33.2,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 14, 10:10PM-10:15PM ET",32962.9997,4,79.9,50.7,34.7,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 14, 10:15PM-10:20PM ET",40420.7427,2,86.1,45.4,26.7,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 14, 10:20PM-10:25PM ET",38136.1982,6,86.3,47.3,29.5,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 14, 10:25PM-10:30PM ET",9108.0263,2,85.8,51.9,36.6,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 14, 10:30PM-10:35PM ET",13934.5079,4,81.1,51.4,34.5,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 14, 10:35PM-10:40PM ET",48370.033800000005,4,72.0,44.4,30.2,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 14, 10:40PM-10:45PM ET",9029.8896,10,75.5,47.1,31.6,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 14, 10:45PM-10:50PM ET",8665.0762,2,90.9,55.0,31.8,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 14, 10:50PM-10:55PM ET",18350.0393,8,79.0,47.8,30.0,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 14, 10:55PM-11:00PM ET",29215.373300000003,4,79.2,46.3,31.4,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 14, 11:00PM-11:05PM ET",47638.39599999999,2,77.4,48.1,32.0,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 14, 11:05PM-11:10PM ET",28486.5574,8,77.2,40.9,25.3,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 14, 11:10PM-11:15PM ET",28214.7836,4,77.7,49.4,34.1,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 14, 11:15PM-11:20PM ET",10466.5458,8,80.8,53.1,35.3,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 14, 11:20PM-11:25PM ET",18315.639600000002,4,68.9,37.4,24.8,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 14, 11:25PM-11:30PM ET",30486.1388,4,84.6,50.7,32.7,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 14, 11:30PM-11:35PM ET",27800.497300000003,10,85.0,52.8,32.5,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 14, 11:35PM-11:40PM ET",27571.303499999998,8,75.0,48.0,30.4,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 14, 11:40PM-11:45PM ET",43966.8664,4,72.9,48.8,38.3,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 14, 11:45PM-11:50PM ET",38541.535,4,87.7,55.7,40.1,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 14, 11:50PM-11:55PM ET",34673.1386,4,90.7,46.7,29.6,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 14, 11:55PM-12:00AM ET",11856.086600000002,2,88.0,53.7,37.7,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 14, 8:00PM-8:05PM ET",14824.340900000001,2,85.6,51.5,36.7,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 14, 8:05PM-8:10PM ET",61019.2043,4,78.3,51.3,39.8,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 14, 8:10PM-8:15PM ET",38515.839900000006,4,84.9,61.3,41.4,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 14, 8:15PM-8:20PM ET",4173.1439,2,86.4,58.8,45.7,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 14, 8:20PM-8:25PM ET",24378.451399999998,6,85.9,52.2,32.7,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 14, 8:25PM-8:30PM ET",38985.8288,4,82.9,53.6,34.5,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 14, 8:30PM-8:35PM ET",9559.713600000001,4,78.1,49.4,33.2,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 14, 8:35PM-8:40PM ET",12117.8192,6,90.1,60.3,39.6,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 14, 8:40PM-8:45PM ET",35040.833199999994,4,78.5,47.7,30.2,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 14, 8:45PM-8:50PM ET",41607.8269,6,84.3,56.4,34.7,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 14, 8:50PM-8:55PM ET",24301.8726,4,75.1,37.0,23.0,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 14, 8:55PM-9:00PM ET",42543.072799999994,2,78.0,47.1,34.0,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 14, 9:00PM-9:05PM ET",8301.760600000001,4,76.9,55.5,42.4,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 14, 9:05PM-9:10PM ET",46205.74823,6,77.6,46.8,30.4,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 14, 9:10PM-9:15PM ET",36322.3819,4,74.5,46.2,31.7,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 14, 9:15PM-9:20PM ET",14621.901,6,88.7,55.4,33.9,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 14, 9:20PM-9:25PM ET",5943.26968,2,95.3,61.3,43.1,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 14, 9:25PM-9:30PM ET",14430.5276,2,83.7,49.1,35.0,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 14, 9:30PM-9:35PM ET",33553.5115,4,78.7,49.9,36.4,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 14, 9:35PM-9:40PM ET",35097.8385,4,86.0,54.9,35.6,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 14, 9:40PM-9:45PM ET",38587.2553,4,81.0,56.2,43.2,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 14, 9:45PM-9:50PM ET",5231.5181,4,77.3,55.2,46.6,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 14, 9:50PM-9:55PM ET",6342.3727,2,78.9,47.1,34.1,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 14, 9:55PM-10:00PM ET",39247.9461,8,74.4,42.8,26.4,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 10:00AM-10:05AM ET",12179.7454,6,79.0,56.0,44.6,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 10:05AM-10:10AM ET",67347.0392,2,69.9,42.2,30.4,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 10:10AM-10:15AM ET",53133.061100000006,4,85.9,55.7,43.2,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 10:15AM-10:20AM ET",46316.7979,2,94.5,79.6,64.8,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 10:20AM-10:25AM ET",13601.206799999998,8,87.2,67.5,54.6,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 10:25AM-10:30AM ET",45164.280099999996,2,75.5,44.6,32.4,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 10:30AM-10:35AM ET",20750.0957,6,89.7,67.1,51.3,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 10:35AM-10:40AM ET",12035.9012,2,83.8,50.8,36.3,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 10:40AM-10:45AM ET",44724.2114,4,85.0,55.6,44.1,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 10:45AM-10:50AM ET",30156.139799999997,2,89.6,66.2,55.0,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 10:50AM-10:55AM ET",43996.9923,10,90.1,74.1,57.8,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 10:55AM-11:00AM ET",28154.875,8,92.5,72.8,57.2,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 11:00AM-11:05AM ET",76055.2141,2,93.6,63.9,44.0,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 11:05AM-11:10AM ET",52361.7286,2,88.7,53.9,38.0,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 11:10AM-11:15AM ET",15903.6047,8,90.8,72.2,57.4,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 11:15AM-11:20AM ET",42250.5653,4,92.6,68.1,51.5,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 11:20AM-11:25AM ET",19776.6064,6,88.0,64.9,51.8,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 11:25AM-11:30AM ET",37191.990699999995,10,88.6,64.8,51.7,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 11:30AM-11:35AM ET",52512.304800000005,4,75.6,50.2,37.4,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 11:35AM-11:40AM ET",48586.029500000004,2,78.3,46.4,33.5,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 11:40AM-11:45AM ET",52336.204600000005,2,95.5,83.2,67.6,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 11:45AM-11:50AM ET",60294.398400000005,2,92.8,65.9,45.4,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 11:50AM-11:55AM ET",81339.7926,2,86.5,54.4,38.3,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 11:55AM-12:00PM ET",36958.7387,4,94.2,71.6,56.3,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 12:00AM-12:05AM ET",6148.3163,2,84.9,49.1,35.0,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 12:00PM-12:05PM ET",5677.3006000000005,2,89.7,52.9,37.5,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 12:05AM-12:10AM ET",12795.3384,8,86.8,58.8,38.4,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 12:05PM-12:10PM ET",29592.3331,8,86.7,70.8,59.4,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 12:10AM-12:15AM ET",7243.471100000001,6,78.5,50.3,33.8,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 12:10PM-12:15PM ET",47550.467599999996,6,87.5,64.3,50.0,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 12:15AM-12:20AM ET",26410.2192,4,92.7,56.9,32.9,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 12:15PM-12:20PM ET",9616.9909,4,81.9,55.8,43.6,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 12:20AM-12:25AM ET",13770.8351,4,81.1,51.9,34.2,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 12:20PM-12:25PM ET",49015.8582,2,94.6,73.3,50.4,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 12:25AM-12:30AM ET",5590.5551000000005,6,73.5,49.9,37.5,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 12:25PM-12:30PM ET",12128.4568,6,92.2,78.6,66.5,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 12:30AM-12:35AM ET",28680.020999999997,6,85.0,47.3,29.6,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 12:30PM-12:35PM ET",58724.0006,4,81.0,53.3,40.6,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 12:35AM-12:40AM ET",5913.3904,6,77.6,50.7,36.0,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 12:35PM-12:40PM ET",20521.703100000002,4,84.3,61.5,46.5,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 12:40AM-12:45AM ET",28381.994000000002,10,84.7,49.8,30.5,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 12:40PM-12:45PM ET",51142.4257,6,86.5,64.0,51.0,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 12:45AM-12:50AM ET",22559.944300000003,8,80.9,42.3,27.2,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 12:45PM-12:50PM ET",18079.186199999996,4,73.7,48.3,39.6,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 12:50AM-12:55AM ET",20316.8394,10,81.1,53.6,34.6,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 12:50PM-12:55PM ET",38687.038199999995,4,96.0,84.6,69.8,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 12:55AM-1:00AM ET",17419.1049,10,78.4,45.5,28.1,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 12:55PM-1:00PM ET",71916.63990000001,6,87.9,66.7,53.2,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 1:00AM-1:05AM ET",11916.6454,2,75.9,45.7,33.0,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 1:00PM-1:05PM ET",5143.297500000001,2,85.1,54.5,39.2,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 1:05AM-1:10AM ET",46002.0915,2,82.1,48.3,34.5,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 1:05PM-1:10PM ET",44383.3209,8,90.3,73.2,58.6,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 1:10AM-1:15AM ET",63205.3803,6,68.8,46.0,33.6,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 1:10PM-1:15PM ET",45995.274000000005,6,92.9,82.3,68.1,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 1:15AM-1:20AM ET",36816.9121,8,75.9,43.9,25.8,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 1:15PM-1:20PM ET",53230.5912,6,91.9,73.0,56.7,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 1:20AM-1:25AM ET",60788.7856,2,78.2,45.5,32.8,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 1:20PM-1:25PM ET",6133.0740000000005,4,80.7,66.3,51.5,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 1:25AM-1:30AM ET",32376.4179,8,84.2,43.6,26.4,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 1:25PM-1:30PM ET",31700.8079,10,92.7,72.2,56.5,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 1:30AM-1:35AM ET",9000.3266,4,86.4,48.3,31.2,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 1:30PM-1:35PM ET",3801.647,2,95.1,77.3,62.2,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 1:35AM-1:40AM ET",10055.830100000001,4,79.7,50.3,33.4,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 1:35PM-1:40PM ET",40825.99769999999,2,89.2,53.8,38.1,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 1:40AM-1:45AM ET",21216.833899999998,2,78.2,47.4,34.1,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 1:40PM-1:45PM ET",7354.1164,2,84.3,70.2,52.9,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 1:45AM-1:50AM ET",31130.2311,4,90.3,54.8,32.4,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 1:45PM-1:50PM ET",13124.09,6,90.6,73.4,58.6,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 1:50AM-1:55AM ET",26568.2897,6,67.7,44.0,32.9,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 1:50PM-1:55PM ET",12975.9458,4,90.3,70.0,51.4,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 1:55AM-2:00AM ET",29041.9974,4,83.9,52.2,34.0,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 1:55PM-2:00PM ET",437.46160000000003,4,85.3,63.9,54.1,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 2:00AM-2:05AM ET",38155.8266,2,86.6,50.3,35.8,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 2:00PM-2:05PM ET",2759.8294,4,88.4,63.9,49.4,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 2:05AM-2:10AM ET",50576.1543,4,86.7,58.5,39.3,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 2:05PM-2:10PM ET",10528.5703,10,82.5,63.2,51.6,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 2:10AM-2:15AM ET",36622.420399999995,4,74.8,46.0,29.1,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 2:10PM-2:15PM ET",27326.822599999996,4,92.7,77.3,64.4,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 2:15AM-2:20AM ET",28459.2836,8,77.8,43.5,26.9,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 2:15PM-2:20PM ET",50847.706,4,95.1,79.1,59.5,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 2:20AM-2:25AM ET",39103.003600000004,4,84.8,47.8,30.9,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 2:20PM-2:25PM ET",45289.8753,4,95.3,81.9,64.0,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 2:25AM-2:30AM ET",37155.995899999994,10,81.5,50.2,31.1,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 2:25PM-2:30PM ET",831.3830999999999,2,96.0,85.3,72.1,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 2:30AM-2:35AM ET",8871.7753,2,80.5,47.6,34.4,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 2:30PM-2:35PM ET",31825.744300000002,8,85.1,63.1,49.8,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 2:35AM-2:40AM ET",21977.5762,4,83.1,46.4,29.8,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 2:35PM-2:40PM ET",3491.0819,10,93.0,80.2,64.1,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 2:40AM-2:45AM ET",31915.9432,8,82.9,49.7,31.3,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 2:40PM-2:45PM ET",4943.735500000001,8,93.9,82.7,67.3,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 2:45AM-2:50AM ET",36557.575800000006,6,88.8,52.0,32.9,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 2:45PM-2:50PM ET",18026.3148,4,88.2,61.5,46.9,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 2:50AM-2:55AM ET",15674.5723,2,77.6,46.6,33.8,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 2:50PM-2:55PM ET",4644.2583,6,83.7,66.6,54.5,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 2:55AM-3:00AM ET",19324.172400000003,6,83.2,49.7,30.9,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 3:00AM-3:05AM ET",4662.07252,2,83.3,48.6,34.9,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 3:00PM-3:05PM ET",41707.5987,2,96.6,86.2,71.7,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 3:05AM-3:10AM ET",42426.363,8,88.7,57.4,36.4,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 3:05PM-3:10PM ET",48066.9807,10,90.4,68.8,50.3,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 3:10AM-3:15AM ET",43581.8057,8,77.7,48.5,33.3,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 3:10PM-3:15PM ET",34355.183000000005,4,93.8,73.8,56.7,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 3:15AM-3:20AM ET",48168.59387,4,77.9,50.8,36.9,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 3:15PM-3:20PM ET",23765.8954,6,91.6,70.6,53.9,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 3:20AM-3:25AM ET",29277.9753,8,80.0,48.2,32.8,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 3:20PM-3:25PM ET",52491.23230000001,2,90.4,71.7,58.2,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 3:25AM-3:30AM ET",21548.3999,8,84.3,49.9,33.5,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 3:25PM-3:30PM ET",48364.673200000005,4,91.5,69.6,53.5,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 3:30AM-3:35AM ET",6576.85238,4,83.9,51.9,35.6,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 3:30PM-3:35PM ET",66653.31060000001,4,82.8,56.9,45.6,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 3:35AM-3:40AM ET",15919.884900000001,8,83.9,53.9,35.5,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 3:35PM-3:40PM ET",35225.5098,2,83.9,49.4,35.4,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 3:40AM-3:45AM ET",24397.272699999998,4,78.8,48.5,28.3,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 3:40PM-3:45PM ET",47155.318799999994,10,90.0,70.1,55.4,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 3:45AM-3:50AM ET",11212.410500000002,6,78.6,44.6,28.3,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 3:45PM-3:50PM ET",5036.1361,4,84.8,64.8,54.3,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 3:50AM-3:55AM ET",40535.74770000001,4,79.5,51.2,34.4,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 3:50PM-3:55PM ET",51240.1171,6,91.6,66.0,50.2,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 3:55AM-4:00AM ET",6412.533,2,85.4,52.0,37.0,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 3:55PM-4:00PM ET",18351.7906,6,86.2,65.6,51.0,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 4:00AM-4:05AM ET",35829.802899999995,2,88.7,51.1,36.4,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 4:00PM-4:05PM ET",34688.4234,6,91.8,70.0,50.7,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 4:05AM-4:10AM ET",10691.4237,6,90.2,50.3,29.9,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 4:05PM-4:10PM ET",45907.8681,8,88.6,67.0,50.1,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 4:10AM-4:15AM ET",36250.592000000004,4,83.1,48.9,31.5,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 4:10PM-4:15PM ET",20300.0535,6,92.6,73.7,55.1,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 4:15AM-4:20AM ET",19321.2568,6,83.5,48.1,30.5,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 4:15PM-4:20PM ET",19480.5944,6,90.6,67.2,51.0,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 4:20AM-4:25AM ET",11868.6747,4,76.9,50.1,35.4,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 4:20PM-4:25PM ET",71806.7657,2,75.4,45.1,32.8,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 4:25AM-4:30AM ET",56114.9449,6,76.5,49.9,35.1,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 4:25PM-4:30PM ET",55002.66489999999,8,90.9,66.7,47.9,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 4:30AM-4:35AM ET",71949.9149,2,77.2,46.1,33.4,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 4:30PM-4:35PM ET",63214.2809,8,87.1,63.1,50.2,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 4:35AM-4:40AM ET",14907.129400000002,6,87.1,52.5,30.3,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 4:35PM-4:40PM ET",15758.4709,6,86.1,65.2,53.5,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 4:40AM-4:45AM ET",66029.3763,4,81.6,50.3,33.3,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 4:40PM-4:45PM ET",20459.920700000002,4,88.6,65.7,49.7,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 4:45AM-4:50AM ET",27528.1356,10,81.4,46.7,28.4,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 4:45PM-4:50PM ET",13019.816200000001,4,88.7,60.4,46.1,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 4:50AM-4:55AM ET",9899.3688,2,78.7,46.2,33.3,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 4:50PM-4:55PM ET",50563.2301,8,89.5,68.9,52.5,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 4:55AM-5:00AM ET",47960.3502,10,80.3,48.0,30.3,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 4:55PM-5:00PM ET",19688.697,2,81.0,48.1,34.7,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 5:00AM-5:05AM ET",44821.3978,4,81.9,43.8,25.8,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 5:00PM-5:05PM ET",27271.3857,10,83.7,47.1,28.4,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 5:05AM-5:10AM ET",46361.1513,6,86.5,50.5,31.2,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 5:05PM-5:10PM ET",16941.1874,4,91.6,68.3,44.4,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 5:10AM-5:15AM ET",13167.9382,8,76.4,49.5,32.5,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 5:10PM-5:15PM ET",68438.6901,6,83.9,59.8,41.9,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 5:15AM-5:20AM ET",55224.8336,2,77.2,46.1,33.3,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 5:15PM-5:20PM ET",41401.5245,10,88.9,66.9,43.4,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 5:20AM-5:25AM ET",5492.3761,2,75.8,44.9,32.6,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 5:20PM-5:25PM ET",104816.7239,8,86.5,60.4,40.4,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 5:25AM-5:30AM ET",25414.808399999998,6,84.0,47.0,29.6,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 5:25PM-5:30PM ET",7457.0644,2,75.0,45.5,33.1,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 5:30AM-5:35AM ET",10264.6507,6,85.1,51.8,31.8,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 5:30PM-5:35PM ET",59388.7022,8,88.4,62.4,41.1,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 5:35AM-5:40AM ET",26050.716099999998,8,89.1,51.6,31.1,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 5:35PM-5:40PM ET",31200.921400000003,2,94.8,68.0,42.0,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 5:40AM-5:45AM ET",55350.7317,4,79.9,54.6,39.8,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 5:40PM-5:45PM ET",67889.41149999999,10,86.0,61.0,44.1,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 5:45AM-5:50AM ET",9498.2717,6,81.4,52.5,37.0,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 5:45PM-5:50PM ET",13916.2575,4,79.8,52.8,41.3,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 5:50AM-5:55AM ET",41124.628600000004,6,85.8,44.7,27.5,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 5:50PM-5:55PM ET",60243.9479,8,83.4,57.0,43.9,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 5:55AM-6:00AM ET",43817.50290000001,6,75.1,51.1,34.8,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 5:55PM-6:00PM ET",17842.7003,8,83.2,58.4,42.1,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 6:00AM-6:05AM ET",54814.4073,6,80.0,49.8,32.4,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 6:00PM-6:05PM ET",70459.7948,4,90.0,61.9,42.7,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 6:05AM-6:10AM ET",44611.8079,4,77.7,48.5,35.9,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 6:05PM-6:10PM ET",41560.34420000001,2,94.6,72.6,44.3,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 6:10AM-6:15AM ET",49610.4151,2,82.0,47.7,34.2,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 6:10PM-6:15PM ET",19008.7313,4,84.6,59.3,42.4,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 6:15AM-6:20AM ET",17165.9594,4,90.7,57.6,36.9,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 6:15PM-6:20PM ET",49537.9064,8,79.4,55.8,39.4,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 6:20AM-6:25AM ET",45150.9053,8,88.1,57.1,36.3,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 6:20PM-6:25PM ET",19897.5821,4,83.1,55.2,35.5,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 6:25AM-6:30AM ET",19819.1998,2,85.5,60.1,42.1,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 6:25PM-6:30PM ET",19568.1555,2,84.3,51.0,36.2,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 6:30AM-6:35AM ET",38333.876599999996,4,87.1,48.3,30.9,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 6:30PM-6:35PM ET",46771.2528,6,88.6,61.0,43.7,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 6:35AM-6:40AM ET",40607.7959,2,87.6,51.3,36.4,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 6:35PM-6:40PM ET",45295.1683,4,84.7,62.1,47.4,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 6:40AM-6:45AM ET",43710.660500000005,6,81.1,53.6,37.8,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 6:40PM-6:45PM ET",20185.6959,6,85.4,58.9,42.9,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 6:45AM-6:50AM ET",32500.837699999996,6,86.9,54.7,35.5,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 6:45PM-6:50PM ET",21882.5285,2,74.0,43.8,30.0,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 6:50AM-6:55AM ET",30027.79,6,89.6,59.0,37.4,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 6:50PM-6:55PM ET",50906.6288,6,83.5,56.5,44.3,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 6:55AM-7:00AM ET",79017.86910000001,8,77.1,51.5,38.2,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 6:55PM-7:00PM ET",26683.5734,2,79.7,47.2,34.1,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 7:00AM-7:05AM ET",33347.0981,6,88.5,61.2,42.7,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 7:00PM-7:05PM ET",46290.4639,6,87.2,55.8,36.8,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 7:05AM-7:10AM ET",60381.5542,8,81.4,55.3,44.4,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 7:05PM-7:10PM ET",50744.2935,2,94.0,69.5,47.5,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 7:10AM-7:15AM ET",32785.1631,6,76.6,48.5,31.1,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 7:10PM-7:15PM ET",49974.4353,8,88.1,59.6,43.1,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 7:15AM-7:20AM ET",38702.029299999995,2,91.5,68.7,50.2,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 7:15PM-7:20PM ET",13484.569200000002,6,85.7,57.1,43.7,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 7:20AM-7:25AM ET",62919.628000000004,8,87.5,56.7,37.8,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 7:20PM-7:25PM ET",20826.6327,4,87.1,61.0,41.6,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 7:25AM-7:30AM ET",33129.704999999994,6,87.9,60.4,43.1,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 7:25PM-7:30PM ET",49910.9197,6,85.7,57.2,44.5,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 7:30AM-7:35AM ET",22930.9038,6,81.2,56.2,39.7,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 7:30PM-7:35PM ET",14705.865000000002,10,91.6,64.7,42.7,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 7:35AM-7:40AM ET",7982.112899999999,6,81.2,51.5,38.0,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 7:35PM-7:40PM ET",41055.4945,2,81.6,48.3,34.8,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 7:40AM-7:45AM ET",21422.2489,8,90.7,58.6,34.5,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 7:40PM-7:45PM ET",30582.315800000004,4,86.6,56.7,39.7,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 7:45AM-7:50AM ET",40959.319,6,79.7,54.1,38.3,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 7:45PM-7:50PM ET",43925.9773,4,79.6,47.8,31.5,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 7:50AM-7:55AM ET",53917.9695,4,75.5,49.6,38.1,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 7:50PM-7:55PM ET",46698.09359999999,4,81.4,52.8,39.4,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 7:55AM-8:00AM ET",15008.713200000002,8,86.3,56.5,40.4,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 7:55PM-8:00PM ET",20449.8138,10,88.3,60.8,40.8,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 8:00AM-8:05AM ET",12618.325,4,78.4,50.2,37.2,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 8:05AM-8:10AM ET",55418.6229,2,83.6,51.7,36.9,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 8:10AM-8:15AM ET",28112.692199999998,2,68.8,52.8,46.9,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 8:15AM-8:20AM ET",41592.0988,4,81.8,51.8,36.2,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 8:20AM-8:25AM ET",13533.4637,2,88.9,56.9,40.1,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 8:25AM-8:30AM ET",16055.279600000002,2,78.0,49.5,34.5,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 8:30AM-8:35AM ET",23360.0284,8,84.9,58.2,39.0,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 8:35AM-8:40AM ET",40546.2722,2,92.1,68.0,53.2,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 8:40AM-8:45AM ET",62333.4734,6,90.6,62.9,45.2,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 8:45AM-8:50AM ET",47129.0671,8,86.0,59.5,39.2,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 8:50AM-8:55AM ET",48736.9983,4,91.8,63.5,43.5,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 8:55AM-9:00AM ET",15277.923300000002,4,92.8,62.3,42.4,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 9:00AM-9:05AM ET",8888.1534,6,75.2,46.6,32.4,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 9:05AM-9:10AM ET",86420.2076,2,77.2,45.2,32.7,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 9:10AM-9:15AM ET",57599.0121,4,83.3,54.4,41.8,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 9:15AM-9:20AM ET",72366.5288,2,87.0,50.1,35.6,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 9:20AM-9:25AM ET",76446.627,4,91.9,65.1,43.9,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 9:25AM-9:30AM ET",19475.7522,4,92.0,70.9,50.5,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 9:30AM-9:35AM ET",32398.807200000003,4,88.9,57.7,41.4,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 9:35AM-9:40AM ET",17389.2376,6,90.8,64.6,50.5,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 9:40AM-9:45AM ET",9423.154,6,82.0,52.3,42.2,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 9:45AM-9:50AM ET",41247.4482,4,91.2,60.6,45.9,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 9:50AM-9:55AM ET",24326.296199999997,4,90.5,72.5,60.0,0.0
+"Bitcoin 5-min, June","Bitcoin Up or Down - June 15, 9:55AM-10:00AM ET",36413.0298,10,91.1,75.4,60.3,0.0
+"Counter-Strike, who wins",Counter-Strike: 1WIN vs B8 (BO3) - PGL Masters Bucharest: European Qualifier Playoffs,267705.03162,40,93.7,74.8,57.9,0.0
+"Counter-Strike, who wins",Counter-Strike: 6666 vs Nice Try (BO1) - Roman Imperium Cup Group B,6332.99112,2,31.0,17.1,8.6,41.4
+"Counter-Strike, who wins",Counter-Strike: 9z vs G2 (BO3) - FISSURE PLAYGROUND Group A,205737.23017,84,94.9,85.4,73.1,0.0
+"Counter-Strike, who wins",Counter-Strike: Alliance vs TYLOO (BO3) - FISSURE PLAYGROUND Group B,109642.20689999999,58,95.8,83.5,69.6,0.0
+"Counter-Strike, who wins",Counter-Strike: Alliance vs magic (BO3) - FISSURE PLAYGROUND Group B,1340410.2595799998,50,91.9,75.4,64.1,0.0
+"Counter-Strike, who wins",Counter-Strike: Astralis vs 5star (BO3) - FISSURE PLAYGROUND Group A,291550.46427,72,93.1,77.5,65.5,0.0
+"Counter-Strike, who wins",Counter-Strike: Back to Back  vs Galorys (BO3) - PGL Masters Bucharest: South American Closed Qualifier Playoffs,32475.80919,80,85.1,58.5,42.2,0.4
+"Counter-Strike, who wins",Counter-Strike: Bebop vs WBT Academy (BO3) - NODWIN Clutch Series Play-In Group D,4863.34721,86,57.7,22.1,11.2,22.5
+"Counter-Strike, who wins",Counter-Strike: Esport Academy Copenhagen vs ex-Zero Tenacity (BO3) - CCT Europe Series #8 Group Stage,1880.5672299999997,38,77.8,41.3,25.6,4.7
+"Counter-Strike, who wins",Counter-Strike: FLXRE vs MADMAN (BO3) - CCT Europe Contenders #9 Playoffs,5646.45637,64,44.3,10.0,5.0,30.8
+"Counter-Strike, who wins",Counter-Strike: Falcons Force vs mellren (BO3) - CCT Europe Closed Qualifier: Series #9 Group A,10360.1799,46,77.1,35.5,21.7,2.5
+"Counter-Strike, who wins",Counter-Strike: Flame Hard vs Nice Try (BO1) - Roman Imperium Cup Group B,52.59664,2,38.1,16.6,8.3,46.5
+"Counter-Strike, who wins",Counter-Strike: G2 vs 5star (BO3) - FISSURE PLAYGROUND Group A,240172.9549,56,94.3,77.9,63.5,0.0
+"Counter-Strike, who wins",Counter-Strike: Giant Pandas vs STATE (BO1) - Roman Imperium Cup Group B,2.53184,6,37.8,27.8,14.3,48.3
+"Counter-Strike, who wins",Counter-Strike: INOX Division vs Black Phoenix (BO3) - CCT Europe Series #8 Group Stage,42390.73054,58,70.2,38.4,24.1,1.7
+"Counter-Strike, who wins",Counter-Strike: Inner Circle Academy vs Fire Flux Esports (BO3) - CCT Europe Challengers Series Playoffs,24265.90485,68,79.9,41.1,28.0,1.8
+"Counter-Strike, who wins",Counter-Strike: KAMUI vs DNK (BO3) - Exort Fiesta Closed Qualifier: Series #2 Play-In,1692.0244,4,45.7,13.3,6.6,36.8
+"Counter-Strike, who wins",Counter-Strike: KUUSAMO.gg vs LPH Gaming (BO3) - ESEA Advanced Europe Playoffs,3264.90217,44,65.2,25.5,14.6,8.3
+"Counter-Strike, who wins",Counter-Strike: Legacy vs FURIA (BO3) - FISSURE PLAYGROUND Group B,354020.21573999996,48,95.3,83.7,71.8,0.0
+"Counter-Strike, who wins",Counter-Strike: MADMAN vs MASQ (BO3) - CCT Europe Contenders #9 Playoffs,2322.3875399999997,58,44.9,10.8,5.4,11.5
+"Counter-Strike, who wins",Counter-Strike: Marsborne vs Without a Roof (BO3) - NSTLGA League Playoffs,3898.86294,40,57.7,30.1,18.3,8.8
+"Counter-Strike, who wins",Counter-Strike: NAVI Junior vs OLDBOYS- (BO3) - ESEA Advanced Europe Playoffs,8468.22909,60,56.4,19.5,11.1,9.8
+"Counter-Strike, who wins",Counter-Strike: NIP vs Inner Circle Esports (BO3) - PGL Masters Bucharest: European Qualifier Playoffs,25137.337509999998,64,91.3,65.8,48.4,0.8
+"Counter-Strike, who wins",Counter-Strike: Nemiga vs K27 (BO3) - 1win Private Club #1: Closed Qualifier Playoffs,40727.44561,94,93.0,73.3,60.7,0.0
+"Counter-Strike, who wins",Counter-Strike: Noir Verse vs ex-Zero Tenacity (BO3) - CCT Europe Challengers Series Playoffs,10103.19607,54,47.8,12.1,6.3,22.2
+"Counter-Strike, who wins",Counter-Strike: Nuclear TigeRES vs BET-M 33 (BO3) - PGL Masters Bucharest: European Qualifier Playoffs,16558.77175,56,66.2,38.1,27.8,11.4
+"Counter-Strike, who wins",Counter-Strike: Orgless vs Finishers (BO3) - PGL Masters Bucharest: Oceanic Qualifier Playoffs,146.05,126,98.3,98.1,90.9,0.0
+"Counter-Strike, who wins",Counter-Strike: PARIVISION vs magic (BO3) - FISSURE PLAYGROUND Group B,95834.06393,62,94.9,82.9,71.2,0.0
+"Counter-Strike, who wins",Counter-Strike: ReThink vs Misa Esports (BO3) - NODWIN Clutch Series Play-In Group C,1717.3086999999998,62,99.0,98.9,98.0,0.0
+"Counter-Strike, who wins",Counter-Strike: Regnum4Games vs Huskies eSport (BO3) - DACH CS Masters Regular Season,245.9078,24,39.7,8.6,4.3,36.8
+"Counter-Strike, who wins",Counter-Strike: Revenge vs Legion (BO3) - PGL Masters Bucharest: West Asian Qualifier Playoffs,612.3035100000001,32,30.5,6.1,3.1,53.0
+"Counter-Strike, who wins",Counter-Strike: Revise vs Teletubisie (BO3) - Exort Fiesta Closed Qualifier: Series #2 Play-In,18284.86137,58,61.4,21.8,11.8,2.3
+"Counter-Strike, who wins",Counter-Strike: SAW vs 6666 (BO1) - Roman Imperium Cup Group B,2333.12333,8,49.2,26.5,13.3,35.4
+"Counter-Strike, who wins",Counter-Strike: SINQU Rehti vs ENCE Prospects (BO3) - United21 Group A,378.17116999999996,26,50.8,16.5,8.4,30.1
+"Counter-Strike, who wins",Counter-Strike: STATE vs 6666 (BO1) - Roman Imperium Cup Group B,1598.80572,4,48.9,11.1,5.5,46.7
+"Counter-Strike, who wins",Counter-Strike: ShindeN vs Turma do Pagode (BO3) - PGL Masters Bucharest: South American Closed Qualifier Playoffs,48541.5511,84,78.8,46.6,30.7,0.4
+"Counter-Strike, who wins",Counter-Strike: Sinners vs Nemiga (BO3) - PGL Masters Bucharest: European Qualifier Playoffs,99366.65755999999,90,94.1,75.4,56.9,0.0
+"Counter-Strike, who wins",Counter-Strike: Sinners vs Nuclear TigeRES (BO3) - 1win Private Club #1: Closed Qualifier Playoffs,187055.94791000005,72,85.8,59.2,42.5,1.1
+"Counter-Strike, who wins",Counter-Strike: TEAM ASCEND vs Inner Circle Prospect (BO3) - United21 Group A,5534.53273,44,54.2,21.9,13.1,24.4
+"Counter-Strike, who wins",Counter-Strike: TEIKO vs Gothboiclique (BO1) - Roman Imperium Cup Group A,2294.1311100000003,12,38.0,16.3,10.9,37.3
+"Counter-Strike, who wins",Counter-Strike: TEIKO vs REVENIX (BO1) - Roman Imperium Cup Group A,48.0622,6,15.9,3.2,1.6,69.8
+"Counter-Strike, who wins",Counter-Strike: TEIKO vs maybe (BO1) - Roman Imperium Cup Group A,4138.919599999999,140,84.9,26.3,13.7,5.2
+"Counter-Strike, who wins",Counter-Strike: The Golden Horde vs pivstar (BO3) - CCT Europe Contenders #9 Playoffs,8109.048660000002,24,40.6,13.9,7.1,40.4
+"Counter-Strike, who wins",Counter-Strike: gothboiclique vs Quintessence (BO3) - CCT Europe Contenders #9 Playoffs,6453.20896,62,49.5,13.4,6.9,22.0
+"Counter-Strike, who wins",Counter-Strike: largadosypelados vs TEIKO (BO1) - Roman Imperium Cup Group A,11150.107500000004,170,90.6,54.1,28.0,0.0
+"Counter-Strike, who wins",Counter-Strike: maybe vs Gothboiclique (BO1) - Roman Imperium Cup Group A,112.68840000000002,4,39.7,19.0,9.5,50.2
+"Counter-Strike, who wins",Counter-Strike: maybe vs REVENIX (BO1) - Roman Imperium Cup Group A,214.48355999999998,4,35.3,15.4,7.9,38.6
+"Counter-Strike, who wins",Counter-Strike: megoshort vs Misa Esports (BO3) - CCT Europe Challengers Series Playoffs,21194.6032,72,73.1,41.2,27.3,6.0
+"Counter-Strike, who wins",Counter-Strike: paiN vs Back to Back  (BO3) - PGL Masters Bucharest: South American Closed Qualifier Playoffs,16299.4105,50,72.0,49.2,36.9,2.1
+"NBA, point spread",Bucks vs. Grizzlies,21146.377629999995,34,94.1,85.5,73.9,0.0
+"NBA, point spread",Hawks vs. Trail Blazers,13108.628850000001,54,85.9,66.6,53.9,0.5
+"NBA, point spread",Hornets vs. Wizards,8421.875489999999,48,92.2,79.4,68.2,0.0
+"NBA, point spread",Knicks vs. Heat,16366.181649999999,60,92.6,81.9,69.3,0.0
+"NBA, point spread",Magic vs. 76ers,35729.54756,44,80.6,54.9,45.4,0.0
+"NBA, point spread",Nuggets vs. Jazz,11648.604140000003,52,92.9,82.0,71.8,0.0
+"NBA, point spread",Timberwolves vs. Suns,62859.5086,44,80.9,52.9,43.7,0.3
+"NBA, point spread",Warriors vs. Cavaliers,18742.089060000002,48,91.9,80.6,69.4,0.0
+"NBA, total points",Bucks vs. Grizzlies,68913.89725000001,46,81.8,54.1,47.6,3.1
+"NBA, total points",Hawks vs. Trail Blazers,18021.917820000002,60,94.0,82.7,71.2,0.0
+"NBA, total points",Hornets vs. Wizards,35578.66204,44,91.6,83.1,75.2,0.0
+"NBA, total points",Knicks vs. Heat,36651.71734999999,24,92.8,82.2,72.0,0.0
+"NBA, total points",Magic vs. 76ers,7303.5578000000005,56,82.8,55.2,42.6,0.0
+"NBA, total points",Nuggets vs. Jazz,44134.88326,40,82.0,57.1,47.5,0.0
+"NBA, total points",Timberwolves vs. Suns,27374.500500000002,30,82.4,58.5,48.2,0.7
+"NBA, total points",Warriors vs. Cavaliers,12674.469830000002,52,93.4,83.3,72.5,0.0
+"NBA, who wins",Bucks vs. Grizzlies,28043.909279999996,18,96.9,93.5,90.1,0.0
+"NBA, who wins",Hawks vs. Trail Blazers,1709923.9353800002,48,97.2,94.8,93.4,0.0
+"NBA, who wins",Hornets vs. Wizards,513279.60854000004,56,98.0,96.5,95.1,0.0
+"NBA, who wins",Magic vs. 76ers,750912.93734,52,97.8,96.3,94.7,0.0
+"NBA, who wins",Nuggets vs. Jazz,1067742.0335,44,98.2,96.5,95.0,0.0
+"NBA, who wins",Warriors vs. Cavaliers,1360868.48462,56,98.3,96.6,94.9,0.0
+"UFC, who wins","UFC 330: Charles Johnson vs. Eduardo Chapolin (Catchweight, Prelims)",197039.27587,82,98.7,96.9,93.9,0.0
+"UFC, who wins","UFC 330: Chidi Njokuani vs. Joel Álvarez (Welterweight, Prelims)",245867.76844,94,98.3,96.8,95.7,0.0
+"UFC, who wins","UFC 330: Dustin Stoltzfus vs. Mansur Abdul-Malik (Middleweight, Prelims)",451942.41772,122,97.7,96.2,94.5,0.0
+"UFC, who wins","UFC 330: Eric McConico vs. Donte Johnson (Middleweight, Early Prelims)",25655.156020000002,70,97.0,96.2,95.5,0.7
+"UFC, who wins","UFC 330: Islam Makhachev vs. Ian Machado Garry (Welterweight, Main Card)",2617308.29833,172,98.4,98.2,97.7,0.0
+"UFC, who wins","UFC 330: Jalin Turner vs. Kauê Fernandes (Lightweight, Prelims)",563734.4221699999,132,99.0,98.8,98.6,0.0
+"UFC, who wins","UFC 330: Mackenzie Dern vs. Gillian Robertson (Women's Strawweight, Main Card)",1875366.3021,148,98.6,98.2,97.7,0.0
+"Weather, New York (July)",Highest temperature in NYC on July 15?,12469.77892,980,69.2,31.7,18.4,6.7
+"Weather, New York (July)",Highest temperature in NYC on July 16?,12341.54523,490,58.8,25.9,14.7,1.7
+"Weather, New York (July)",Highest temperature in NYC on July 17?,11918.16331,1044,57.9,25.3,14.3,10.1
+"Weather, world cities (Dec)",Highest temperature in Hong Kong on December 12?,19815.69244,1082,31.5,7.6,3.8,38.7
+"Weather, world cities (Dec)",Highest temperature in London on December 12?,7058.842999999999,1280,46.2,11.4,5.7,17.5
+"Weather, world cities (Dec)",Highest temperature in Los Angeles on December 12?,4543.0715,1286,51.6,12.8,6.4,19.5
+"Weather, world cities (Dec)",Highest temperature in NYC on December 12?,5454.11536,1436,44.7,10.8,5.4,21.0
+"Weather, world cities (Dec)",Highest temperature in Sao Paulo on December 12?,2776.74583,1014,31.5,7.2,3.6,30.2
+"Weather, world cities (Dec)",Highest temperature in Seoul (Incheon) on December 13?,2052.1682299999998,1044,44.1,13.6,6.9,22.1
+"Weather, world cities (Dec)",Highest temperature in Shanghai on December 13?,4748.23135,1060,33.6,8.6,4.4,36.1
+"Weather, world cities (Dec)",Highest temperature in Tokyo on December 13?,5274.60833,1134,47.4,13.5,6.8,23.8
+"Weather, world cities (Dec)",Highest temperature in Wellington on December 13?,5720.056480000001,552,30.6,8.3,4.5,4.2
+"World Cup, who wins",France vs. England,1476823.0325,14,98.9,98.1,96.7,0.0
+"World Cup, who wins",Spain vs. Argentina,3125034.3789850003,52,99.5,98.9,98.1,0.0
